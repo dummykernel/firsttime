@@ -1,2 +1,2 @@
 # firsttime
-Learning first time
+Learning first time kernel development & Git
